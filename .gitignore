@@ -1,0 +1,4 @@
+# Ignore Parcel cache and build output
+.parcel-cache/
+dist/
+node_modules/
